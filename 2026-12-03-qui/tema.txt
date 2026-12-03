@@ -1,0 +1,1 @@
+regras e LGPD: acesso à planilha de clientes (post único, dica pura)
